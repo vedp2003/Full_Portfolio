@@ -59,10 +59,10 @@ const AboutMe = () => {
             technologies.
           </p>
           <p className="about-me-description">
-            I currently work at KPMG as a full-time Software Engineer, where I focus on integrating software and AI solutions into business workflows. My work includes full-stack engineering, developing agentic workflows, implementing Retrieval-Augmented Generation (RAG) pipelines, and building practical AI-driven applications that address real-world challenges. I'm excited about leveraging emerging technologies to create innovative and impactful solutions, while continuing to expand my expertise in cloud computing, AI, and scalable systems.
+            I currently work at KPMG as a full-time AI Software Engineer, where I focus on integrating software and AI solutions into business workflows. My work includes full-stack and cloud engineering, developing agentic workflows, implementing Retrieval-Augmented Generation (RAG) pipelines, building MCP servers and Claude integrations, and creating secure AI-driven applications that address real-world challenges. I'm excited about leveraging emerging technologies to create innovative and impactful solutions, while continuing to expand my expertise in cloud computing, AI, and scalable systems.
           </p>
           <p className="about-me-description">
-            I also have certifications in Microsoft Azure Fundamentals, Microsoft Azure AI Fundamentals, and Microsoft Azure Data Fundamentals, and I am actively pursuing more advanced associate-level certifications (AWS, Azure) to continue deepening my expertise in cloud and AI technologies.
+            I also hold multiple certifications from Microsoft and Anthropic, and I am currently pursuing more advanced certifications (ex: AWS, Azure) to continue deepening my expertise in cloud and AI technologies.
           </p>
         </div>
         <div className="about-me-right">
