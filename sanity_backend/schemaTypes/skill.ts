@@ -25,6 +25,7 @@ export default defineType({
           { title: "Machine Learning/AI", value: "machine-learning-ai" },
           { title: "Productivity Tools", value: "productivity-tools" },
           { title: "Design Tools", value: "design-tools" },
+          { title: "Certifications", value: "certifications" },
         ],
       },
     }),

@@ -24,9 +24,12 @@ const Skills = () => {
           acc[skill.category].push(skill);
           return acc;
         }, {});
+        const ordered = Object.keys(groupedSkills).sort((a, b) =>
+          a === "certifications" ? -1 : b === "certifications" ? 1 : 0
+        );
         setSkills(groupedSkills);
-        setCategories(Object.keys(groupedSkills));
-        setActiveCategory(Object.keys(groupedSkills)[0]);
+        setCategories(ordered);
+        setActiveCategory(ordered[0]);
       })
       .catch(console.error);
 
@@ -53,6 +56,7 @@ const Skills = () => {
       "machine-learning-ai": "Machine Learning/AI",
       "productivity-tools": "Productivity Tools",
       "design-tools": "Design Tools",
+      "certifications": "Certifications",
     };
     return titles[category] || category;
   };
@@ -79,7 +83,7 @@ const Skills = () => {
       animate="visible"
     >
       <motion.div className="my-skills-container">
-        <h1 className="my-skills-title">MY SKILLS</h1>
+        <h1 className="my-skills-title">SKILLS & CERTIFICATIONS</h1>
 
         {isMobile ? (
           // Mobile View
@@ -149,7 +153,7 @@ const Skills = () => {
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeCategory}
-                className="skills-display"
+                className="skills-display certs-display"
                 variants={skillVariants}
                 initial="hidden"
                 animate="visible"
