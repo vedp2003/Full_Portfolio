@@ -83,7 +83,7 @@ const Skills = () => {
       animate="visible"
     >
       <motion.div className="my-skills-container">
-        <h1 className="my-skills-title">SKILLS & CERTIFICATIONS</h1>
+        <h1 className="my-skills-title">SKILLS & CERTS</h1>
 
         {isMobile ? (
           // Mobile View
