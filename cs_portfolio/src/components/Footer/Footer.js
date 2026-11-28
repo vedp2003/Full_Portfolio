@@ -24,7 +24,7 @@ const Footer = () => {
             <FaLinkedin className="icon" /> LinkedIn
           </a>
         </div>
-        <p className="copyright">© 2025 Ved Patel. All rights reserved.</p>
+        <p className="copyright">© {new Date().getFullYear()} Ved Patel. All rights reserved.</p>
       </div>
     </footer>
   );
