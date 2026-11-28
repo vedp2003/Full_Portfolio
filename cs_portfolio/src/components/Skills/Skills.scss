@@ -60,6 +60,24 @@
             .my-skills-title {
               font-size: 1.8rem;
             }
+
+            .skills-accordion .accordion-item .accordion-button {
+              font-size: 1.15rem;
+            }
+          }
+        }
+      }
+
+      @media (max-width: 768px) {
+        .skills-section {
+          padding: 1.5rem 1rem;
+
+          .my-skills-container {
+            padding: 1.5rem 1rem;
+
+            .my-skills-title {
+              font-size: 1.8rem;
+            }
           }
         }
       }
